@@ -1,0 +1,120 @@
+/* 
+- White: hsl(0, 0%, 100%)
+
+- Slate 300: hsl(212, 45%, 89%)
+- Slate 500: hsl(216, 15%, 48%)
+- Slate 900: hsl(218, 44%, 22%) */
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(212, 45%, 89%);
+}
+
+
+
+.container{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 400px;
+  padding: 20px ;
+  background-color: hsl(0, 0%, 100%) ;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.container img{
+  width: 100%;
+  border-radius: 8px;
+  
+}
+
+.input-group{
+  display:flex;
+  flex-direction: row;
+  gap: 5px;
+  
+}
+
+.input-group input, 
+  button{
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 1em;  
+}
+
+.input-group input {
+  width: 100%;
+  border: 1px solid hsl(216, 15%, 48%);
+  background-color:hsl(212, 45%, 89%);
+  border: none;
+  outline: none;
+
+  
+
+  &:focus{
+    border: 1px solid #2B7EFA;
+  }
+}
+
+.input-group button{
+  border: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  
+  background-color: hsl(212, 45%, 89%);
+  color:hsl(218, 44%, 22%);
+  cursor: pointer;
+  transition: background-color ease .5s ;
+
+  &:hover{
+    background-color:#4a90f8 ;
+    color:hsl(0, 0%, 100%) ;
+  }
+
+}
+
+.description{
+  display: flex;
+  flex-direction: column;
+  
+  text-align: center;
+  
+}
+
+.description h2{
+  font-weight: bold;
+  padding: 20px;
+  color:hsl(218, 44%, 22%) ;
+  
+  font-size: 1.5rem;
+}
+
+.description p{
+  padding-bottom: 20px;
+  
+  color:hsl(216, 15%, 48%) ;
+}
+
+/* Footer */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
